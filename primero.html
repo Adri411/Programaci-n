@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //javacript
+        // console.log( "Buenas tardes me llamo Adrián y tengo 17 años");
+
+            let saludo = "Hola"; // Declaración + Inicialización
+            let nombre = prompt ("¿Cómo te llamas?"); // Para preguntar al usuario
+            let mayorDeEdad = prompt ("¿Qué edad tienes?");
+
+            console.log(saludo + " me llamo " + nombre); //Plasmar texto a la web que ve el programador
+            document.write(saludo + " me llamo " + nombre); //Plasmar texto a la web que ve el usuario
+
+            alert (saludo + " " + nombre) // Para alertar o enviar algo al usuario 
+
+            if (mayorDeEdad >=18){
+                document.writeln("Eres mayor de edad. PUEDES PASAR")
+            }else {
+                document.writeln("No eres mayor de edad. NO PUEDES PASAR")
+            }
+    </script>
+
+</body>
+</html>
